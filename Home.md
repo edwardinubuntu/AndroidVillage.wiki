@@ -24,11 +24,11 @@ The faster Android emulator. It's even easier to use and has lots more functiona
 
 A sweet new take on Android
 
-# Online learning courses
-
 ## [Gradle Please](http://gradleplease.appspot.com/)
 
 By using this website, it's so easy for us to find gradle project.
+
+# Online learning courses
 
 ## [Code school](https://www.codeschool.com/)
 
