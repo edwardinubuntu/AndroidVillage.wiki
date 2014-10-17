@@ -20,6 +20,10 @@ Android Studio is a new Android development environment based on IntelliJ IDEA. 
 
 The faster Android emulator. It's even easier to use and has lots more functionalities.
 
+## [Android 5 Lollipop](http://www.android.com/versions/lollipop-5-0/)
+
+A sweet new take on Android
+
 # Online learning courses
 
 ## [Code school](https://www.codeschool.com/)
