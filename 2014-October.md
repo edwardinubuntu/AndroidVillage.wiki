@@ -25,6 +25,8 @@ Homework
 * Place a text view and put calculator class into view's touch handler. By doing this, will bring calculate app to live.
 * Think about what make this calculator more cool, put into new project and submit to Google Play Store.
 
-## 11/01
+## Coming up
 
-* Google Play Store
+* Google Play Store.
+* How to use internet, networking.
+* Show stuff on map.
