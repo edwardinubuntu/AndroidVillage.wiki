@@ -18,7 +18,8 @@ Homework
 * Get view from LayoutInflater.
 * Touch event, listener.
 * Design calculator object, prepare method.
-* Wrap all together
+* Build an android apk file. [Building and Running](http://developer.android.com/tools/building/index.html)
+* [Publishing Overview](http://developer.android.com/tools/publishing/publishing_overview.html)
 
 Homework
 
