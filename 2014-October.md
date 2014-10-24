@@ -12,3 +12,19 @@
 Homework
 
 * Place calculator buttons in layout and show them. Buttons will be: 0~9, and '.', '+', '-', '*', '/', '=' and off course the display label for number.
+
+## 10/25
+
+* Get view from LayoutInflater.
+* Touch event, listener.
+* Design calculator object, prepare method.
+* Wrap all together
+
+Homework
+
+* Place a text view and put calculator class into view's touch handler. By doing this, will bring calculate app to live.
+* Think about what make this calculator more cool, put into new project and submit to Google Play Store.
+
+## 11/01
+
+* Google Play Store
