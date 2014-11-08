@@ -16,6 +16,10 @@ SSH keys are a way to identify trusted computers, without involving passwords. T
 
 Android Studio is a new Android development environment based on IntelliJ IDEA. It provides new features and improvements over Eclipse ADT and will be the official Android IDE once it's ready.
 
+## [Android layout pattern](http://www.android-app-patterns.com/)
+
+Design inspiration for your Android app
+
 ## [GenyMotion](http://www.genymotion.com/)
 
 The faster Android emulator. It's even easier to use and has lots more functionalities.
