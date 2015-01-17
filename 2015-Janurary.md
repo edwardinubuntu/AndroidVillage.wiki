@@ -28,3 +28,7 @@
 * 介紹 App https://www.dropbox.com/s/gsq2ee9qgmr3gce/Presotea-release.apk?dl=0
 
 ## 上課心得
+
+## 分享
+
+* Movie http://vlog.xuite.net/play/Wlp5UHVkLTIwOTc5MjA4LmZsdg==/%E5%90%8D%E5%98%B4%E5%87%BA%E4%BB%BB%E5%8B%99-00h00m00s-00h56m05s-
