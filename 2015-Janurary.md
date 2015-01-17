@@ -26,6 +26,9 @@
 ## 課程重點
 
 * 介紹 App https://www.dropbox.com/s/gsq2ee9qgmr3gce/Presotea-release.apk?dl=0
+* 街景的地標位置可以切換
+* 抓取地理座標
+* 從兩點座標計算位置
 
 ## 上課心得
 
