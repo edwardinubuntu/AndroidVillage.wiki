@@ -19,8 +19,12 @@
 
 ## 上課心得
 
+* 把街景切換到
+
 # 1/ 17 (Sat)
 
 ## 課程重點
+
+* 介紹 App https://www.dropbox.com/s/gsq2ee9qgmr3gce/Presotea-release.apk?dl=0
 
 ## 上課心得
