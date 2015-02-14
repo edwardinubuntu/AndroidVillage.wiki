@@ -21,6 +21,7 @@ Android Studio is a new Android development environment based on IntelliJ IDEA. 
 Design inspiration for your Android app
 
 ## [GenyMotion](http://www.genymotion.com/)
+## [Action Bar and Tab Icon Generator](http://romannurik.github.io/AndroidAssetStudio/icons-actionbar.html#source.space.trim=1&source.space.pad=0&name=ic_action_example&theme=light&color=33b5e5%2C60)
 
 The faster Android emulator. It's even easier to use and has lots more functionalities.
 
