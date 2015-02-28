@@ -5,7 +5,7 @@
 
 ## 應用
 
-以 NFC / QRcode / Barcode 應用：
+以 NFC / QRcode / Barcode 應用，例如 NFC 扮演角色、手機裡面網路扮演角色：
 
 * 
 * 
